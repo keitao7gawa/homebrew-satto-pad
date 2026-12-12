@@ -1,6 +1,6 @@
 cask "satto-pad" do
-  version "1.1.2"
-  sha256 "eefade6c6bf137bb6f199c085aff0a435c4b550d23fc4a6390bfc1d433751729"
+  version "1.1.3"
+  sha256 "382f581183a8a4a63050a3c043c364ccaa13c285b36f1a9e95843ffc6a50eb49"
 
   url "https://github.com/keitao7gawa/satto-pad/releases/download/v#{version}/SattoPad.dmg"
   name "Satto Pad"
